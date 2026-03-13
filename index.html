@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+html, body{
+  margin:0;
+  padding:0;
+  height:100%;
+}
+
+/* full screen background video */
+.bg-video{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-1;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<video class="bg-video"
+       autoplay
+       muted
+       loop
+       playsinline
+       preload="metadata">
+
+  <source src="video/background.mp4" type="video/mp4">
+
+</video>
+
+</body>
+</html>
